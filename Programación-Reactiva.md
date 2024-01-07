@@ -1,3 +1,5 @@
+### Programación Reactiva
+
 La programación reactiva es un paradigma de programación que se centra en la propagación automática de los cambios de estado y en la construcción de sistemas que pueden manejar flujos de datos y eventos de manera eficiente.
 
 La programación reactiva es un concepto que se ha popularizado en los últimos años, especialmente en Android, gracias a la aparición de Frameworks como RxJava.
